@@ -1,0 +1,37 @@
+# Generated logs and records
+*.log
+logs
+*.tmp
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# OS metadata
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Backup files
+*.bak
+*.swp
+*.swo
+
+# Build artifacts
+build/
+bin/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 其他
+plans/
+.kilo/agent-manager.json
+temp/
+
+# Local scenarios materialized by the SemiSim replay experiment
+/Library/resources/trainticket-multi-semi-sim-replay/
+/Library/resources/sock-shop-multi-semi-sim-replay/

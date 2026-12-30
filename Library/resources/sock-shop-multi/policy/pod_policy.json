@@ -1,0 +1,100 @@
+{
+  "pod_groups": [
+    {
+      "pod_group_name": "FrontEnd",
+      "selection_policy": "round_robin",
+      "initial_count": 3,
+      "service_name": "front-end",
+      "map_port": 21001,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Carts",
+      "selection_policy": "round_robin",
+      "initial_count": 4,
+      "service_name": "carts",
+      "map_port": 21002,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Catalogue",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "catalogue",
+      "map_port": 21003,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Orders",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "orders",
+      "map_port": 21004,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Payment",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "payment",
+      "map_port": 21005,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Shipping",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "shipping",
+      "map_port": 21006,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "QueueMaster",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "queue-master",
+      "map_port": 21007,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "UserService",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "user",
+      "map_port": 21008,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    }
+  ]
+}

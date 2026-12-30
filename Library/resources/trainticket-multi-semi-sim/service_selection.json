@@ -1,0 +1,26 @@
+{
+  "simulated_services": [
+    "ts-config-service",
+    "ts-price-service",
+    "ts-route-service",
+    "ts-station-service",
+    "ts-train-food-service",
+    "ts-train-service"
+  ],
+  "real_service_count": 40,
+  "simulated_replica_count": 14,
+  "decision": {
+    "ts-train-food-service": "active read-only leaf with exact operation fixture",
+    "ts-config-service": "static read operations with exact numeric named-config fixture",
+    "ts-station-service": "active read-only reference data with complete consistent snapshot",
+    "ts-train-service": "active read-only reference data with exact name operations",
+    "ts-route-service": "active read-only reference data with exact route operations",
+    "ts-price-service": "active read-only reference data with exact route/train operations"
+  },
+  "not_selected": {
+    "ts-notification-service": "currently unreachable because Preserve is excluded",
+    "stateful_services": "orders, contacts, assurance, payment, seat and user state must remain authoritative",
+    "orchestrators": "gateway, travel, travel2, basic, cancel, execute and rebook must preserve real fanout/state",
+    "inactive_leaves": "avatar/news/ticket-office/voucher replacement would be unobservable"
+  }
+}

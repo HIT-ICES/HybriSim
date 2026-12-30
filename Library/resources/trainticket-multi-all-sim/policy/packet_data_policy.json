@@ -1,0 +1,4 @@
+{
+  "flush_interval_s": 1,
+  "flush_directory": "logs/pkgs"
+}

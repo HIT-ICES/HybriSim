@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "user_name": "user-sock-shop",
+      "mode": "real",
+      "ip": [10, 114, 30, 10],
+      "count": 1000,
+      "source_port_range": [49152, 65535],
+      "real": {
+        "listener_port": 40999,
+        "request_timeout_s": 30.0,
+        "fallback_target_service": "front-end"
+      }
+    }
+  ]
+}

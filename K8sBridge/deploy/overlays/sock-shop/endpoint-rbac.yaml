@@ -1,0 +1,13 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: hybrisim-k8s-bridge-endpoints
+  namespace: sock-shop
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: hybrisim-k8s-bridge-endpoints
+subjects:
+  - kind: ServiceAccount
+    name: hybrisim-k8s-bridge
+    namespace: hybrisim-bridge

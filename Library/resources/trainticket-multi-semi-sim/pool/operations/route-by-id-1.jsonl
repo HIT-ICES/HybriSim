@@ -1,0 +1,1 @@
+{"body":"{\"data\":{\"distances\":[0,500,700,1200],\"endStation\":\"beijing\",\"id\":\"9fc9c261-3263-4bfa-82f8-bb44e06b2f52\",\"startStation\":\"nanjing\",\"stations\":[\"nanjing\",\"xuzhou\",\"jinan\",\"beijing\"]},\"msg\":\"Success\",\"status\":1}","header":"{\"Content-Type\":\"application/json\"}","status":200}

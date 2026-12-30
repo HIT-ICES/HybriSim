@@ -1,0 +1,4 @@
+{
+  "save_interval_s": 1.0,
+  "flush_directory": "logs/stats/"
+}

@@ -1,0 +1,1 @@
+{"body":"{\"health\":[{\"service\":\"queue-master\",\"status\":\"OK\",\"date\":\"2026-08-12T12:58:11.143Z\"},{\"service\":\"queue-master-rabbitmq\",\"status\":\"OK\",\"date\":\"2026-08-12T12:58:11.143Z\"}]}","header":"{\"Content-Type\":\"application/json;charset=UTF-8\"}"}

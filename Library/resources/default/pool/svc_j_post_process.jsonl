@@ -1,0 +1,5 @@
+{"body":"{\"result\":136.0}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"post-process\",\"X-Response-Time\":\"0.06\"}"}
+{"body":"{\"result\":800.0}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"post-process\",\"X-Response-Time\":\"0.09\"}"}
+{"body":"{\"result\":3136.0}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"post-process\",\"X-Response-Time\":\"0.06\"}"}
+{"body":"{\"result\":288.0}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"post-process\",\"X-Response-Time\":\"0.09\"}"}
+{"body":"{\"result\":1764.0}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"post-process\",\"X-Response-Time\":\"0.06\"}"}

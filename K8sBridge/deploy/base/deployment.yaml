@@ -1,0 +1,76 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: hybrisim-k8s-bridge
+  namespace: hybrisim-bridge
+  labels:
+    app.kubernetes.io/name: hybrisim-k8s-bridge
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: hybrisim-k8s-bridge
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: hybrisim-k8s-bridge
+    spec:
+      serviceAccountName: hybrisim-k8s-bridge
+      terminationGracePeriodSeconds: 10
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 65532
+        runAsGroup: 65532
+        fsGroup: 65532
+        fsGroupChangePolicy: OnRootMismatch
+      containers:
+        - name: agent
+          image: hybrisim-k8s-bridge:dev
+          imagePullPolicy: IfNotPresent
+          envFrom:
+            - configMapRef:
+                name: hybrisim-k8s-bridge-config
+          ports:
+            - name: control
+              containerPort: 9090
+            - name: intercept
+              containerPort: 8080
+            - name: diagnostics
+              containerPort: 8081
+          volumeMounts:
+            - name: bridge-auth
+              mountPath: /var/run/secrets/hybrisim
+              readOnly: true
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: diagnostics
+            initialDelaySeconds: 1
+            periodSeconds: 2
+          livenessProbe:
+            httpGet:
+              path: /livez
+              port: diagnostics
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: 250m
+              memory: 128Mi
+            limits:
+              cpu: "4"
+              memory: 1Gi
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+            readOnlyRootFilesystem: true
+            runAsNonRoot: true
+            runAsUser: 65532
+      volumes:
+        - name: bridge-auth
+          secret:
+            secretName: hybrisim-bridge-auth
+            defaultMode: 0440

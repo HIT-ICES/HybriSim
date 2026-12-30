@@ -1,0 +1,5 @@
+{"body":"{\"product\":6.0,\"z\":3.0}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"pre-process\",\"X-Forwarded-For\":\"10.0.0.1\"}"}
+{"body":"{\"product\":20.0,\"z\":6.0}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"pre-process\",\"X-Forwarded-For\":\"10.0.0.2\"}"}
+{"body":"{\"product\":56.0,\"z\":9.0}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"pre-process\",\"X-Forwarded-For\":\"10.0.0.1\"}"}
+{"body":"{\"product\":12.0,\"z\":4.5}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"pre-process\",\"X-Forwarded-For\":\"10.0.0.2\"}"}
+{"body":"{\"product\":42.0,\"z\":7.0}","header":"{\"X-Service\":\"svc-j\",\"X-Phase\":\"pre-process\",\"X-Forwarded-For\":\"10.0.0.1\"}"}

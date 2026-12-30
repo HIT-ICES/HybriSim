@@ -1,0 +1,665 @@
+{
+  "links": [
+    {
+      "from": "ts-admin-basic-info-service",
+      "to": "ts-config-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-basic-info-service",
+      "to": "ts-contacts-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-basic-info-service",
+      "to": "ts-price-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-basic-info-service",
+      "to": "ts-station-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-basic-info-service",
+      "to": "ts-train-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-order-service",
+      "to": "ts-order-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-order-service",
+      "to": "ts-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-route-service",
+      "to": "ts-route-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-route-service",
+      "to": "ts-station-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-travel-service",
+      "to": "ts-route-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-travel-service",
+      "to": "ts-station-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-travel-service",
+      "to": "ts-train-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-travel-service",
+      "to": "ts-travel-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-travel-service",
+      "to": "ts-travel2-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-admin-user-service",
+      "to": "ts-user-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-auth-service",
+      "to": "ts-verification-code-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-basic-service",
+      "to": "ts-price-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-basic-service",
+      "to": "ts-route-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-basic-service",
+      "to": "ts-station-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-basic-service",
+      "to": "ts-train-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-cancel-service",
+      "to": "ts-inside-payment-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-cancel-service",
+      "to": "ts-notification-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-cancel-service",
+      "to": "ts-order-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-cancel-service",
+      "to": "ts-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-cancel-service",
+      "to": "ts-user-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-consign-service",
+      "to": "ts-consign-price-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-execute-service",
+      "to": "ts-order-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-execute-service",
+      "to": "ts-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-food-delivery-service",
+      "to": "ts-station-food-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-food-service",
+      "to": "ts-delivery-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-food-service",
+      "to": "ts-station-food-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-food-service",
+      "to": "ts-train-food-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-food-service",
+      "to": "ts-travel-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-inside-payment-service",
+      "to": "ts-order-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-inside-payment-service",
+      "to": "ts-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-inside-payment-service",
+      "to": "ts-payment-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-order-other-service",
+      "to": "ts-station-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-order-service",
+      "to": "ts-station-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-assurance-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-basic-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-consign-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-contacts-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-food-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-notification-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-order-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-seat-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-security-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-station-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-travel2-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-other-service",
+      "to": "ts-user-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-assurance-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-basic-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-consign-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-contacts-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-food-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-notification-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-seat-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-security-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-station-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-travel-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-preserve-service",
+      "to": "ts-user-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-rebook-service",
+      "to": "ts-inside-payment-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-rebook-service",
+      "to": "ts-order-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-rebook-service",
+      "to": "ts-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-rebook-service",
+      "to": "ts-route-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-rebook-service",
+      "to": "ts-seat-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-rebook-service",
+      "to": "ts-train-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-rebook-service",
+      "to": "ts-travel-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-rebook-service",
+      "to": "ts-travel2-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-route-plan-service",
+      "to": "ts-route-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-route-plan-service",
+      "to": "ts-travel-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-route-plan-service",
+      "to": "ts-travel2-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-seat-service",
+      "to": "ts-config-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-seat-service",
+      "to": "ts-order-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-seat-service",
+      "to": "ts-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-security-service",
+      "to": "ts-order-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-security-service",
+      "to": "ts-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel-plan-service",
+      "to": "ts-route-plan-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel-plan-service",
+      "to": "ts-seat-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel-plan-service",
+      "to": "ts-train-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel-plan-service",
+      "to": "ts-travel-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel-plan-service",
+      "to": "ts-travel2-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel-service",
+      "to": "ts-basic-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel-service",
+      "to": "ts-route-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel-service",
+      "to": "ts-seat-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel-service",
+      "to": "ts-train-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel2-service",
+      "to": "ts-basic-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel2-service",
+      "to": "ts-route-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel2-service",
+      "to": "ts-seat-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-travel2-service",
+      "to": "ts-train-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-user-service",
+      "to": "ts-auth-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-wait-order-service",
+      "to": "ts-preserve-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-admin-basic-info-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-admin-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-admin-route-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-admin-travel-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-admin-user-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-assurance-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-auth-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-avatar-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-basic-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-cancel-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-config-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-consign-price-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-consign-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-contacts-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-execute-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-food-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-inside-payment-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-notification-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-order-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-order-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-payment-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-preserve-other-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-preserve-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-price-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-rebook-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-route-plan-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-route-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-seat-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-security-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-station-food-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-station-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-train-food-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-train-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-travel2-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-travel-plan-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-travel-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-user-service",
+      "policy": "round_robin"
+    },
+    {
+      "from": "ts-gateway-service",
+      "to": "ts-verification-code-service",
+      "policy": "round_robin"
+    }
+  ],
+  "ingress": [
+    {
+      "service_name": "ts-gateway-service",
+      "policy": "round_robin"
+    }
+  ]
+}

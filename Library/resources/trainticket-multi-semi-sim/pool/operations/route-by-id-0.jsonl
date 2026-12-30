@@ -1,0 +1,1 @@
+{"body":"{\"data\":{\"distances\":[0,350,1000,1300],\"endStation\":\"taiyuan\",\"id\":\"0b23bd3e-876a-4af3-b920-c50a90c90b04\",\"startStation\":\"shanghai\",\"stations\":[\"shanghai\",\"nanjing\",\"shijiazhuang\",\"taiyuan\"]},\"msg\":\"Success\",\"status\":1}","header":"{\"Content-Type\":\"application/json\"}","status":200}

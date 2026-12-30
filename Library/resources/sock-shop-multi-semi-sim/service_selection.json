@@ -1,0 +1,21 @@
+{
+  "simulated_services": [
+    "catalogue",
+    "payment"
+  ],
+  "real_service_count": 6,
+  "real_replica_count": 13,
+  "simulated_replica_count": 3,
+  "decision": {
+    "catalogue": "active read-only reference-data leaf with complete list, item and tag response fixtures",
+    "payment": "stateless checkout leaf whose observable contract is the authorisation response"
+  },
+  "not_selected": {
+    "front-end": "ingress orchestrator must preserve real fanout behaviour",
+    "carts": "authoritative mutable cart state must remain real",
+    "orders": "stateful checkout orchestrator must remain authoritative",
+    "user": "authentication and customer profile state must remain authoritative",
+    "shipping": "real RabbitMQ publication must preserve asynchronous shipment side effects",
+    "queue-master": "real RabbitMQ consumption preserves asynchronous order side effects"
+  }
+}

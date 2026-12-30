@@ -1,0 +1,3 @@
+{"body":"{\"x\":1.0,\"y\":2.0,\"z\":3.0}","header":"{\"Content-Type\":\"application/json\",\"X-Request-Source\":\"model2ijk-user\",\"X-Trace-Id\":\"trace-ijk-001\"}"}
+{"body":"{\"x\":4.0,\"y\":5.0,\"z\":6.0}","header":"{\"Content-Type\":\"application/json\",\"X-Request-Source\":\"model2ijk-user\",\"X-Trace-Id\":\"trace-ijk-002\"}"}
+{"body":"{\"x\":7.0,\"y\":8.0,\"z\":9.0}","header":"{\"Content-Type\":\"application/json\",\"X-Request-Source\":\"model2ijk-user\",\"X-Trace-Id\":\"trace-ijk-003\"}"}

@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "user_name": "user-trainticket",
+      "mode": "real",
+      "ip": [
+        10,
+        20,
+        20,
+        10
+      ],
+      "count": 1000,
+      "source_port_range": [
+        49152,
+        65535
+      ],
+      "real": {
+        "listener_port": 45688,
+        "request_timeout_s": 30.0
+      }
+    }
+  ]
+}

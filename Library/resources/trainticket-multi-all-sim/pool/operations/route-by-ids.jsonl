@@ -1,0 +1,1 @@
+{"body":"{\"data\":[{\"distances\":[0,1],\"endStation\":\"simulated-4\",\"id\":\"00000000-0000-0000-0000-000000000000\",\"startStation\":\"simulated-3\",\"stations\":[\"simulated-0\",\"simulated-1\"]}],\"msg\":\"Success\",\"status\":1}","header":"{\"Content-Type\":\"application/json\"}","status":200}

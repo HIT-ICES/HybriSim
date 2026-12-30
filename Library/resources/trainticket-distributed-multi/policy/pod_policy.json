@@ -1,0 +1,556 @@
+{
+  "pod_groups": [
+    {
+      "pod_group_name": "AdminBasicInfo_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-admin-basic-info-service",
+      "map_port": 20001,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "AdminOrder_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-admin-order-service",
+      "map_port": 20002,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "AdminRoute_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-admin-route-service",
+      "map_port": 20003,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "AdminTravel_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-admin-travel-service",
+      "map_port": 20004,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "AdminUser_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-admin-user-service",
+      "map_port": 20005,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Assurance_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-assurance-service",
+      "map_port": 20006,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Auth_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-auth-service",
+      "map_port": 20007,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Avatar_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-avatar-service",
+      "map_port": 20008,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Basic_real",
+      "selection_policy": "round_robin",
+      "initial_count": 3,
+      "service_name": "ts-basic-service",
+      "map_port": 20009,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Cancel_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-cancel-service",
+      "map_port": 20010,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Config_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-config-service",
+      "map_port": 20011,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "ConsignPrice_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-consign-price-service",
+      "map_port": 20012,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Consign_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-consign-service",
+      "map_port": 20013,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Contacservice_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-contacts-service",
+      "map_port": 20014,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Delivery_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-delivery-service",
+      "map_port": 20015,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Execute_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-execute-service",
+      "map_port": 20016,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Food_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-food-service",
+      "map_port": 20017,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Gateway_real",
+      "selection_policy": "round_robin",
+      "initial_count": 3,
+      "service_name": "ts-gateway-service",
+      "map_port": 20018,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "InsidePayment_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-inside-payment-service",
+      "map_port": 20019,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "News_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-news-service",
+      "map_port": 20020,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Notification_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-notification-service",
+      "map_port": 20021,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "OrderOther_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-order-other-service",
+      "map_port": 20022,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Order_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-order-service",
+      "map_port": 20023,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Payment_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-payment-service",
+      "map_port": 20024,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "PreserveOther_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-preserve-other-service",
+      "map_port": 20025,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Preserve_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-preserve-service",
+      "map_port": 20026,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Price_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-price-service",
+      "map_port": 20027,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Rebook_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-rebook-service",
+      "map_port": 20028,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "RoutePlan_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-route-plan-service",
+      "map_port": 20029,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Route_real",
+      "selection_policy": "round_robin",
+      "initial_count": 3,
+      "service_name": "ts-route-service",
+      "map_port": 20030,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Seat_real",
+      "selection_policy": "round_robin",
+      "initial_count": 3,
+      "service_name": "ts-seat-service",
+      "map_port": 20031,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Security_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-security-service",
+      "map_port": 20032,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "StationFood_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-station-food-service",
+      "map_port": 20033,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Station_real",
+      "selection_policy": "round_robin",
+      "initial_count": 3,
+      "service_name": "ts-station-service",
+      "map_port": 20034,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "TicketOffice_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-ticket-office-service",
+      "map_port": 20035,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "TrainFood_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-train-food-service",
+      "map_port": 20036,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Train_real",
+      "selection_policy": "round_robin",
+      "initial_count": 3,
+      "service_name": "ts-train-service",
+      "map_port": 20037,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "TravelPlan_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-travel-plan-service",
+      "map_port": 20038,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Travel_real",
+      "selection_policy": "round_robin",
+      "initial_count": 3,
+      "service_name": "ts-travel-service",
+      "map_port": 20039,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Travel2_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-travel2-service",
+      "map_port": 20040,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "UiDashboard_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-ui-dashboard",
+      "map_port": 20041,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "User_real",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "ts-user-service",
+      "map_port": 20042,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "VerificationCode_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-verification-code-service",
+      "map_port": 20043,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "Voucher_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-voucher-service",
+      "map_port": 20044,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "FoodDelivery_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-food-delivery-service",
+      "map_port": 20045,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "WaitOrder_real",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "ts-wait-order-service",
+      "map_port": 20046,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 30.0,
+        "port_name": "http"
+      }
+    }
+  ]
+}

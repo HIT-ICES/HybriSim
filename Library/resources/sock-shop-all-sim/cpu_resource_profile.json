@@ -1,0 +1,38 @@
+{
+  "schema_version": 2,
+  "provenance": {
+    "capacity": "ubuntu-local namespace sock-shop-direct container CPU limits when observed; unmeasured services use a provisional one-core capacity",
+    "service_demand": "accepted low-load operation latency samples scaled to the contending share identified from the 2026-08-21 and 2026-08-22 Direct versus AllSim 4000-user trend calibrations",
+    "intrinsic_delay": "not independently identifiable from the retained observations; defaults to zero",
+    "quality_grade": "C",
+    "limitation": "service_demand_scale is trend-calibrated rather than measured CPU core-seconds; replace it with request-aligned CPU observations before resource-scaling validation"
+  },
+  "services": {
+    "front-end": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "carts": {
+      "capacity_cores": 1.0
+    },
+    "catalogue": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 0.4
+    },
+    "orders": {
+      "capacity_cores": 1.0
+    },
+    "payment": {
+      "capacity_cores": 1.0
+    },
+    "shipping": {
+      "capacity_cores": 1.0
+    },
+    "queue-master": {
+      "capacity_cores": 1.0
+    },
+    "user": {
+      "capacity_cores": 1.0
+    }
+  }
+}

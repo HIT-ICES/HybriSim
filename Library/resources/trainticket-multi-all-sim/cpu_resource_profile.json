@@ -1,0 +1,197 @@
+{
+  "schema_version": 2,
+  "provenance": {
+    "capacity": "ubuntu-local current tt-direct-test Direct Multi deployment CPU limits; unbounded auth/UI services retain finite non-workload fallbacks",
+    "service_demand": "fresh 2026-08-23 warmed Direct Gateway low-load samples for query paths and successful-request histograms from the matching 4000u short run for stateful paths; wall-time samples are converted with the measured service's at-most-one-core reference capacity",
+    "intrinsic_delay": "defaults to zero except for the three explicitly calibrated operation-local mid-tail waits recorded in operation_profiles.json",
+    "tail_calibration": "R8 service-only calibration: station-all, route-by-ids, and contacts-account use a 4% probability of 20 ms non-CPU intrinsic delay; ts-train-food-service uses service_demand_scale 0.44; physical network topology and bandwidth remain unchanged",
+    "quality_grade": "C",
+    "limitation": "replace provisional demand with CPU core-second observations before resource-scaling validation"
+  },
+  "services": {
+    "ts-admin-basic-info-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-admin-order-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-admin-route-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-admin-travel-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-admin-user-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-assurance-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-auth-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-avatar-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-basic-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-cancel-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-config-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-consign-price-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-consign-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-contacts-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-delivery-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-execute-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-food-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-gateway-service": {
+      "capacity_cores": 4.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-inside-payment-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-news-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-notification-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-order-other-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-order-service": {
+      "capacity_cores": 2.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-payment-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-preserve-other-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-preserve-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-price-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-rebook-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-route-plan-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-route-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-seat-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-security-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-station-food-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-station-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-ticket-office-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-train-food-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.44
+    },
+    "ts-train-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-travel-plan-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-travel-service": {
+      "capacity_cores": 4.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-travel2-service": {
+      "capacity_cores": 1.0,
+      "service_demand_scale": 1.0
+    },
+    "ts-ui-dashboard": {
+      "capacity_cores": 0.25,
+      "service_demand_scale": 0.25
+    },
+    "ts-user-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-verification-code-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-voucher-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-food-delivery-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    },
+    "ts-wait-order-service": {
+      "capacity_cores": 0.5,
+      "service_demand_scale": 0.5
+    }
+  }
+}

@@ -1,0 +1,31 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hybrisim-k8s-bridge-control
+  namespace: hybrisim-bridge
+spec:
+  type: NodePort
+  selector:
+    app.kubernetes.io/name: hybrisim-k8s-bridge
+  ports:
+    - name: control
+      port: 9090
+      targetPort: control
+      nodePort: 30090
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: hybrisim-k8s-bridge
+  namespace: hybrisim-bridge
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: hybrisim-k8s-bridge
+  ports:
+    - name: intercept
+      port: 8080
+      targetPort: intercept
+    - name: diagnostics
+      port: 8081
+      targetPort: diagnostics

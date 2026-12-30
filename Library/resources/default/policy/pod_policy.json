@@ -1,0 +1,124 @@
+{
+  "pod_groups": [
+    {
+      "pod_group_name": "A1",
+      "selection_policy": "round_robin",
+      "initial_count": 2,
+      "service_name": "svc-a",
+      "map_port": 9443,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 10.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "B1",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "svc-b",
+      "map_port": 8081,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 5.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "B2",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "svc-b",
+      "map_port": 8082,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 5.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "I1",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "svc-i",
+      "map_port": 9445,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 10.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "I2",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "svc-i",
+      "map_port": 9446,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 10.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "J1_sim",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "svc-j",
+      "map_port": 7081,
+      "mode": "simulated",
+      "simulated": {
+        "has_downstream": true,
+        "downstreams": [
+          {
+            "service_name": "svc-k",
+            "pool": {
+              "jsonl_path": "pool/svc_j_pre_process.jsonl",
+              "mode": "round_robin"
+            }
+          }
+        ],
+        "response_pool": {
+          "jsonl_path": "pool/svc_j_post_process.jsonl",
+          "mode": "random"
+        },
+        "resource": {
+          "capacity_cores": 1.0
+        },
+        "performance": {
+          "service_demand": {
+            "distribution": "normal",
+            "mean": 0.02,
+            "stddev": 0.005,
+            "min": 0.005,
+            "max": 0.08
+          }
+        }
+      }
+    },
+    {
+      "pod_group_name": "K1",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "svc-k",
+      "map_port": 8083,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 5.0,
+        "port_name": "http"
+      }
+    },
+    {
+      "pod_group_name": "K2",
+      "selection_policy": "round_robin",
+      "initial_count": 1,
+      "service_name": "svc-k",
+      "map_port": 8084,
+      "mode": "real",
+      "real": {
+        "request_timeout_s": 5.0,
+        "port_name": "http"
+      }
+    }
+  ]
+}

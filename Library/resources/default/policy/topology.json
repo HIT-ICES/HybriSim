@@ -1,0 +1,29 @@
+{
+  "links": [
+    {
+      "from": "svc-a",
+      "to": "svc-b",
+      "policy": "round_robin"
+    },
+    {
+      "from": "svc-i",
+      "to": "svc-j",
+      "policy": "round_robin"
+    },
+    {
+      "from": "svc-j",
+      "to": "svc-k",
+      "policy": "round_robin"
+    }
+  ],
+  "ingress": [
+    {
+      "service_name": "svc-a",
+      "policy": "round_robin"
+    },
+    {
+      "service_name": "svc-i",
+      "policy": "round_robin"
+    }
+  ]
+}

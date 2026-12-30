@@ -1,0 +1,50 @@
+{
+  "links": [
+    {
+      "from": "front-end",
+      "to": "catalogue",
+      "policy": "round_robin"
+    },
+    {
+      "from": "front-end",
+      "to": "carts",
+      "policy": "round_robin"
+    },
+    {
+      "from": "front-end",
+      "to": "orders",
+      "policy": "round_robin"
+    },
+    {
+      "from": "front-end",
+      "to": "user",
+      "policy": "round_robin"
+    },
+    {
+      "from": "orders",
+      "to": "carts",
+      "policy": "round_robin"
+    },
+    {
+      "from": "orders",
+      "to": "user",
+      "policy": "round_robin"
+    },
+    {
+      "from": "orders",
+      "to": "payment",
+      "policy": "round_robin"
+    },
+    {
+      "from": "orders",
+      "to": "shipping",
+      "policy": "round_robin"
+    }
+  ],
+  "ingress": [
+    {
+      "service_name": "front-end",
+      "policy": "round_robin"
+    }
+  ]
+}

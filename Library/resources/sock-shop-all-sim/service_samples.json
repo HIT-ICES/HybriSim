@@ -1,0 +1,416 @@
+{
+  "provenance": {
+    "purpose": "Sock Shop AllSim response-template audit",
+    "capture_date": "2026-08-12",
+    "capture_host": "ubuntu-local",
+    "capture_namespace": "sock-shop-direct",
+    "image_policy": "locally built images with imagePullPolicy Never",
+    "latency_calibrated": true,
+    "cookie_normalization": "front-end login retained md.sid/logged_in names but replaced ephemeral values with stable synthetic values",
+    "latency_capture_date": "2026-08-21"
+  },
+  "samples": {
+    "front-end-root": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "root",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8"
+      },
+      "body": "<!DOCTYPE html>\n<html lang=\"en\">\n\n<head>\n\n    <meta charset=\"utf-8\">\n    <meta name=\"robots\" content=\"all,follow\">\n    <meta name=\"googlebot\" content=\"index,follow,snippet,archive\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <meta name=\"description\" content=\"WeaveSocks Demo App\">\n    <meta name=\"author\" content=\"Ondrej Svestka | ondrejsvestka.cz\">\n    <meta name=\"keywords\" content=\"\">\n\n    <title>\n        WeaveSocks\n    </title>\n\n    <meta name=\"keywords\" content=\"\">\n\n    <link href='https://fonts.googleapis.com/css?family=Roboto:400,500,700,300,100'\n          rel='stylesheet' type='text/css'>\n\n    <!-- styles -->\n    <link href=\"css/font-awesome.css\" rel=\"stylesheet\">\n    <link href=\"css/bootstrap.min.css\" rel=\"stylesheet\">\n    <link href=\"css/animate.min.css\" rel=\"stylesheet\">\n    <link href=\"css/owl.carousel.css\" rel=\"stylesheet\">\n    <link href=\"css/owl.theme.css\" rel=\"stylesheet\">\n\n    <!-- theme stylesheet -->\n    <link href=\"css/style.blue.css\" rel=\"stylesheet\" id=\"theme-stylesheet\">\n\n    <!-- your stylesheet with modifications -->\n    <link href=\"css/custom.css\" rel=\"stylesheet\">\n\n    <script src=\"js/respond.min.js\"></script>\n\n    <link rel=\"shortcut icon\" href=\"favicon.png\">\n\n\n</head>\n\n<body>\n\n<div id=\"topbar\"></div>\n<div id=\"navbar\"></div>\n\n<div id=\"all\">\n\n    <div id=\"content\">\n\n        <div class=\"container\">\n            <div class=\"col-md-12\">\n                <div id=\"main-slider\">\n                    <div class=\"item\">\n                        <a href=\"detail.html?id=6d62d909-f957-430e-8689-b5129c0bb75e\">\n                            <img class=\"img-responsive\" src=\"img/weave1.jpg\" alt=\"\">\n                        </a>\n                    </div>\n                    <div class=\"item\">\n                        <a href=\"detail.html?id=6d62d909-f957-430e-8689-b5129c0bb75e\">\n                            <img class=\"img-responsive\" src=\"img/weave2.jpg\" alt=\"\">\n                        </a>\n                    </div>\n                    <div class=\"item\">\n                        <a href=\"detail.html?id=6d62d909-f957-430e-8689-b5129c0bb75e\">\n                            <img class=\"img-responsive\" src=\"img/weave3.jpg\" alt=\"\">\n                        </a>\n                    </div>\n                </div>\n                <!-- /#main-slider -->\n            </div>\n        </div>\n\n        <!-- *** ADVANTAGES HOMEPAGE ***\n_________________________________________________________ -->\n        <div id=\"advantages\">\n\n            <div class=\"container\">\n                <div class=\"same-height-row\">\n                    <div class=\"col-sm-4\">\n                        <div class=\"box same-height clickable\">\n                            <div class=\"icon\"><i class=\"fa fa-heart\"></i>\n                            </div>\n\n                            <h3><a href=\"#\">We love socks!</a></h3>\n                            <p>Fun fact: Socks were invented by woolly mammoths\n                                to keep warm. They died out because stupid\n                                humans had to cut their legs off to get their\n                                socks.</p>\n                        </div>\n                    </div>\n\n                    <div class=\"col-sm-4\">\n                        <div class=\"box same-height clickable\">\n                            <div class=\"icon\"><i class=\"fa fa-tags\"></i>\n                            </div>\n\n                            <h3><a href=\"#\">Best prices</a></h3>\n                            <p>We price check our socks with trained monkeys\n                                back at the office.</p>\n                        </div>\n                    </div>\n\n                    <div class=\"col-sm-4\">\n                        <div class=\"box same-height clickable\">\n                            <div class=\"icon\"><i class=\"fa fa-thumbs-up\"></i>\n                            </div>\n\n                            <h3><a href=\"#\">100% satisfaction guaranteed</a>\n                            </h3>\n                            <p>Free returns on most items. Hamsters are\n                                non-returnable once spoken to.</p>\n                        </div>\n                    </div>\n                </div>\n                <!-- /.row -->\n\n            </div>\n            <!-- /.container -->\n\n        </div>\n        <!-- /#advantages -->\n\n        <!-- *** ADVANTAGES END *** -->\n\n        <!-- *** HOT PRODUCT SLIDESHOW ***\n_________________________________________________________ -->\n        <div id=\"hot\">\n\n            <div class=\"box\">\n                <div class=\"container\">\n                    <div class=\"col-md-12\">\n                        <h2>Hot this week</h2>\n                    </div>\n                </div>\n            </div>\n\n            <div class=\"container\">\n                <div class=\"product-slider\" id=\"hot-slider\">\n                </div>\n                <!-- /.product-slider -->\n            </div>\n            <!-- /.container -->\n\n        </div>\n        <!-- /#hot -->\n\n        <!-- *** HOT END *** -->\n\n    </div>\n    <!-- /#content -->\n\n    <div id=\"footer\"></div>\n\n</div>\n<!-- /#all -->\n\n\n<!-- *** SCRIPTS TO INCLUDE ***\n_________________________________________________________ -->\n<script src=\"js/jquery-1.11.0.min.js\"></script>\n<script src=\"js/bootstrap.min.js\"></script>\n<script src=\"js/js.cookie.js\"></script>\n<script src=\"js/client.js\"></script>\n<script src=\"js/jquery.cookie.js\"></script>\n<script src=\"js/waypoints.min.js\"></script>\n<script src=\"js/modernizr.js\"></script>\n<script src=\"js/bootstrap-hover-dropdown.js\"></script>\n<script src=\"js/owl.carousel.min.js\"></script>\n<script src=\"js/front.js\"></script>\n<script src=\"js/jquery.query-object.js\"></script>\n<script src=\"js/client.js\"></script>\n<script>\n\n    $(document).ready(function () {\n        $.ajaxSetup({\n            contentType: \"application/json; charset=utf-8\"\n        });\n\n        console.log(\"Loading components for index.html\");\n        $(\"#topbar\").load(\"topbar.html\");\n        $(\"#navbar\").load(\"navbar.html\");\n        $(\"#footer\").load(\"footer.html\");\n\n        $.getJSON('/catalogue', {size: 5}, function (data) {\n            if (data != null) {\n                $.each(data, function (index, element) {\n                    $('#hot-slider').append(\n                            '<div class=\"item\">\\\n                            <div class=\"product\">\\\n                                <div class=\"flip-container\">\\\n                                    <div class=\"flipper\">\\\n                                        <div class=\"front\">\\\n                                            <a href=\"detail.html?id=' + element.id + '\">\\\n                                            <img src=\"' + element.imageUrl[0] + '\" alt=\"\" class=\"img-responsive\">\\\n                                        </a>\\\n                                    </div>\\\n                                    <div class=\"back\">\\\n                                        <a href=\"detail.html?id=' + element.id + '\">\\\n                                            <img src=\"' + element.imageUrl[1] + '\" alt=\"\" class=\"img-responsive\">\\\n                                        </a>\\\n                                    </div>\\\n                                </div>\\\n                            </div>\\\n                            <a href=\"detail.html?id=' + element.id + '\" class=\"invisible\">\\\n                                <img src=\"' + element.imageUrl[0] + '\" alt=\"\" class=\"img-responsive\">\\\n                            </a>\\\n                            <div class=\"text\">\\\n                                <h3><a href=\"detail.html?id=' + element.id + '\">' + element.name + '</a></h3>\\\n                                <p class=\"price\">$' + element.price + '</p>\\\n                            </div>\\\n                        </div>\\\n                    </div>'\n                    );\n                });\n                $('.product-slider').owlCarousel({\n                    navigation: true, // Show next and prev buttons\n                    slideSpeed: 300,\n                    paginationSpeed: 400,\n                    afterInit: function () {\n                        $('.product-slider .item').css('visibility', 'visible');\n                    }\n                });\n\n                $('#main-slider').owlCarousel({\n                    navigation: true, // Show next and prev buttons\n                    slideSpeed: 300,\n                    paginationSpeed: 400,\n                    autoPlay: true,\n                    stopOnHover: true,\n                    singleItem: true,\n                    afterInit: ''\n                });\n\n            }\n        });\n    })\n</script>\n</body>\n\n</html>\n"
+    },
+    "front-end-catalogue": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "catalogue",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {},
+      "body": "[{\"id\":\"03fef6ac-1896-4ce8-bd69-b798f85c6e0b\",\"name\":\"Holy\",\"description\":\"Socks fit for a Messiah. You too can experience walking in water with these special edition beauties. Each hole is lovingly proggled to leave smooth edges. The only sock approved by a higher power.\",\"imageUrl\":[\"/catalogue/images/holy_1.jpeg\",\"/catalogue/images/holy_2.jpeg\"],\"price\":99.99,\"count\":1,\"tag\":[\"action\",\"magic\"]},{\"id\":\"3395a43e-2d88-40de-b95f-e00e1502085b\",\"name\":\"Colourful\",\"description\":\"proident occaecat irure et excepteur labore minim nisi amet irure\",\"imageUrl\":[\"/catalogue/images/colourful_socks.jpg\",\"/catalogue/images/colourful_socks.jpg\"],\"price\":18,\"count\":438,\"tag\":[\"blue\",\"brown\"]},{\"id\":\"510a0d7e-8e83-4193-b483-e27e09ddc34d\",\"name\":\"SuperSport XL\",\"description\":\"Ready for action. Engineers: be ready to smash that next bug! Be ready, with these super-action-sport-masterpieces. This particular engineer was chased away from the office with a stick.\",\"imageUrl\":[\"/catalogue/images/puma_1.jpeg\",\"/catalogue/images/puma_2.jpeg\"],\"price\":15,\"count\":820,\"tag\":[\"formal\",\"black\",\"sport\"]},{\"id\":\"6d62d909-f957-430e-8689-b5129c0bb75e\",\"name\":\"Weave special\",\"description\":\"Limited issue Weave socks.\",\"imageUrl\":[\"/catalogue/images/weave1.jpg\",\"/catalogue/images/weave2.jpg\"],\"price\":17.15,\"count\":33,\"tag\":[\"black\",\"geek\"]},{\"id\":\"808a2de1-1aaa-4c25-a9b9-6612e8f29a38\",\"name\":\"Crossed\",\"description\":\"A mature sock, crossed, with an air of nonchalance.\",\"imageUrl\":[\"/catalogue/images/cross_1.jpeg\",\"/catalogue/images/cross_2.jpeg\"],\"price\":17.32,\"count\":738,\"tag\":[\"action\",\"red\",\"blue\",\"formal\"]},{\"id\":\"819e1fbf-8b7e-4f6d-811f-693534916a8b\",\"name\":\"Figueroa\",\"description\":\"enim officia aliqua excepteur esse deserunt quis aliquip nostrud anim\",\"imageUrl\":[\"/catalogue/images/WAT.jpg\",\"/catalogue/images/WAT2.jpg\"],\"price\":14,\"count\":808,\"tag\":[\"green\",\"blue\",\"formal\"]},{\"id\":\"837ab141-399e-4c1f-9abc-bace40296bac\",\"name\":\"Cat socks\",\"description\":\"consequat amet cupidatat minim laborum tempor elit ex consequat in\",\"imageUrl\":[\"/catalogue/images/catsocks.jpg\",\"/catalogue/images/catsocks2.jpg\"],\"price\":15,\"count\":175,\"tag\":[\"brown\",\"green\",\"formal\"]},{\"id\":\"a0a4f044-b040-410d-8ead-4de0446aec7e\",\"name\":\"Nerd leg\",\"description\":\"For all those leg lovers out there. A perfect example of a swivel chair trained calf. Meticulously trained on a diet of sitting and Pina Coladas. Phwarr...\",\"imageUrl\":[\"/catalogue/images/bit_of_leg_1.jpeg\",\"/catalogue/images/bit_of_leg_2.jpeg\"],\"price\":7.99,\"count\":115,\"tag\":[\"blue\",\"skin\"]},{\"id\":\"d3588630-ad8e-49df-bbd7-3167f7efb246\",\"name\":\"YouTube.sock\",\"description\":\"We were not paid to sell this sock. It's just a bit geeky.\",\"imageUrl\":[\"/catalogue/images/youtube_1.jpeg\",\"/catalogue/images/youtube_2.jpeg\"],\"price\":10.99,\"count\":801,\"tag\":[\"formal\",\"geek\"]},{\"id\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"name\":\"Classic\",\"description\":\"Keep it simple.\",\"imageUrl\":[\"/catalogue/images/classic.jpg\",\"/catalogue/images/classic2.jpg\"],\"price\":12,\"count\":127,\"tag\":[\"brown\",\"green\"]}]\n"
+    },
+    "front-end-tags": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "tags",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {},
+      "body": "{\"tags\":[\"brown\",\"geek\",\"formal\",\"blue\",\"skin\",\"red\",\"action\",\"sport\",\"black\",\"magic\",\"green\"],\"err\":null}\n"
+    },
+    "front-end-catalogue-item": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "catalogue_item",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {},
+      "body": "{\"id\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"name\":\"Classic\",\"description\":\"Keep it simple.\",\"imageUrl\":[\"/catalogue/images/classic.jpg\",\"/catalogue/images/classic2.jpg\"],\"price\":12,\"count\":127,\"tag\":[\"brown\",\"green\"]}\n"
+    },
+    "front-end-login": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "login",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Set-Cookie": [
+          "logged_in=sock-shop-all-sim; Max-Age=3600; Path=/",
+          "md.sid=s%3Asock-shop-all-sim.synthetic; Path=/; HttpOnly"
+        ]
+      },
+      "body": "Cookie is set"
+    },
+    "front-end-cart": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "cart_after_post",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {},
+      "body": "[{\"id\":\"6a7c6c278719df000109372e\",\"itemId\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"quantity\":1,\"unitPrice\":12.0}]"
+    },
+    "front-end-cart-created": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "cart_post",
+        "captured_at": "2026-08-12"
+      },
+      "status": 201,
+      "headers": {},
+      "body": ""
+    },
+    "front-end-cart-deleted": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "cart_delete",
+        "captured_at": "2026-08-12"
+      },
+      "status": 202,
+      "headers": {},
+      "body": ""
+    },
+    "front-end-order-created": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "orders_post",
+        "captured_at": "2026-08-12"
+      },
+      "status": 201,
+      "headers": {},
+      "body": "{\"id\":\"6a7c6c28683fbb0001d0a204\",\"customerId\":\"57a98d98e4b00679b4a830b2\",\"customer\":{\"id\":null,\"firstName\":\"User\",\"lastName\":\"Name\",\"username\":\"user\",\"addresses\":[],\"cards\":[]},\"address\":{\"id\":null,\"number\":\"246\",\"street\":\"Whitelees Road\",\"city\":\"Glasgow\",\"postcode\":\"G67 3DL\",\"country\":\"United Kingdom\"},\"card\":{\"id\":null,\"longNum\":\"5544154011345918\",\"expires\":\"08/19\",\"ccv\":\"958\"},\"items\":[{\"id\":\"6a7c6c288719df0001093730\",\"itemId\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"quantity\":1,\"unitPrice\":12}],\"shipment\":{\"id\":\"21dd6f03-d5cb-4dba-8e28-daa14d3e418a\",\"name\":\"57a98d98e4b00679b4a830b2\"},\"date\":\"2026-08-12T12:50:48.200+0000\",\"total\":16.99}"
+    },
+    "front-end-orders": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "orders_get",
+        "captured_at": "2026-08-12"
+      },
+      "status": 201,
+      "headers": {},
+      "body": "[{\"customerId\":\"57a98d98e4b00679b4a830b2\",\"customer\":{\"firstName\":\"User\",\"lastName\":\"Name\",\"username\":\"user\",\"addresses\":[],\"cards\":[]},\"address\":{\"number\":\"246\",\"street\":\"Whitelees Road\",\"city\":\"Glasgow\",\"postcode\":\"G67 3DL\",\"country\":\"United Kingdom\"},\"card\":{\"longNum\":\"5544154011345918\",\"expires\":\"08/19\",\"ccv\":\"958\"},\"items\":[{\"itemId\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"quantity\":1,\"unitPrice\":12}],\"shipment\":{\"name\":\"57a98d98e4b00679b4a830b2\"},\"date\":\"2026-08-12T12:50:48.200+0000\",\"total\":16.99,\"_links\":{\"self\":{\"href\":\"http://orders/orders/6a7c6c28683fbb0001d0a204\"},\"order\":{\"href\":\"http://orders/orders/6a7c6c28683fbb0001d0a204\"}}}]"
+    },
+    "catalogue-list": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "catalogue_list",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "body": "[{\"id\":\"03fef6ac-1896-4ce8-bd69-b798f85c6e0b\",\"name\":\"Holy\",\"description\":\"Socks fit for a Messiah. You too can experience walking in water with these special edition beauties. Each hole is lovingly proggled to leave smooth edges. The only sock approved by a higher power.\",\"imageUrl\":[\"/catalogue/images/holy_1.jpeg\",\"/catalogue/images/holy_2.jpeg\"],\"price\":99.99,\"count\":1,\"tag\":[\"action\",\"magic\"]},{\"id\":\"3395a43e-2d88-40de-b95f-e00e1502085b\",\"name\":\"Colourful\",\"description\":\"proident occaecat irure et excepteur labore minim nisi amet irure\",\"imageUrl\":[\"/catalogue/images/colourful_socks.jpg\",\"/catalogue/images/colourful_socks.jpg\"],\"price\":18,\"count\":438,\"tag\":[\"blue\",\"brown\"]},{\"id\":\"510a0d7e-8e83-4193-b483-e27e09ddc34d\",\"name\":\"SuperSport XL\",\"description\":\"Ready for action. Engineers: be ready to smash that next bug! Be ready, with these super-action-sport-masterpieces. This particular engineer was chased away from the office with a stick.\",\"imageUrl\":[\"/catalogue/images/puma_1.jpeg\",\"/catalogue/images/puma_2.jpeg\"],\"price\":15,\"count\":820,\"tag\":[\"formal\",\"black\",\"sport\"]},{\"id\":\"6d62d909-f957-430e-8689-b5129c0bb75e\",\"name\":\"Weave special\",\"description\":\"Limited issue Weave socks.\",\"imageUrl\":[\"/catalogue/images/weave1.jpg\",\"/catalogue/images/weave2.jpg\"],\"price\":17.15,\"count\":33,\"tag\":[\"black\",\"geek\"]},{\"id\":\"808a2de1-1aaa-4c25-a9b9-6612e8f29a38\",\"name\":\"Crossed\",\"description\":\"A mature sock, crossed, with an air of nonchalance.\",\"imageUrl\":[\"/catalogue/images/cross_1.jpeg\",\"/catalogue/images/cross_2.jpeg\"],\"price\":17.32,\"count\":738,\"tag\":[\"action\",\"red\",\"blue\",\"formal\"]},{\"id\":\"819e1fbf-8b7e-4f6d-811f-693534916a8b\",\"name\":\"Figueroa\",\"description\":\"enim officia aliqua excepteur esse deserunt quis aliquip nostrud anim\",\"imageUrl\":[\"/catalogue/images/WAT.jpg\",\"/catalogue/images/WAT2.jpg\"],\"price\":14,\"count\":808,\"tag\":[\"green\",\"blue\",\"formal\"]},{\"id\":\"837ab141-399e-4c1f-9abc-bace40296bac\",\"name\":\"Cat socks\",\"description\":\"consequat amet cupidatat minim laborum tempor elit ex consequat in\",\"imageUrl\":[\"/catalogue/images/catsocks.jpg\",\"/catalogue/images/catsocks2.jpg\"],\"price\":15,\"count\":175,\"tag\":[\"brown\",\"green\",\"formal\"]},{\"id\":\"a0a4f044-b040-410d-8ead-4de0446aec7e\",\"name\":\"Nerd leg\",\"description\":\"For all those leg lovers out there. A perfect example of a swivel chair trained calf. Meticulously trained on a diet of sitting and Pina Coladas. Phwarr...\",\"imageUrl\":[\"/catalogue/images/bit_of_leg_1.jpeg\",\"/catalogue/images/bit_of_leg_2.jpeg\"],\"price\":7.99,\"count\":115,\"tag\":[\"blue\",\"skin\"]},{\"id\":\"d3588630-ad8e-49df-bbd7-3167f7efb246\",\"name\":\"YouTube.sock\",\"description\":\"We were not paid to sell this sock. It's just a bit geeky.\",\"imageUrl\":[\"/catalogue/images/youtube_1.jpeg\",\"/catalogue/images/youtube_2.jpeg\"],\"price\":10.99,\"count\":801,\"tag\":[\"formal\",\"geek\"]},{\"id\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"name\":\"Classic\",\"description\":\"Keep it simple.\",\"imageUrl\":[\"/catalogue/images/classic.jpg\",\"/catalogue/images/classic2.jpg\"],\"price\":12,\"count\":127,\"tag\":[\"brown\",\"green\"]}]\n"
+    },
+    "catalogue-tags": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "catalogue_tags",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "body": "{\"tags\":[\"brown\",\"geek\",\"formal\",\"blue\",\"skin\",\"red\",\"action\",\"sport\",\"black\",\"magic\",\"green\"],\"err\":null}\n"
+    },
+    "catalogue-item": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "catalogue_item",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "body": "{\"id\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"name\":\"Classic\",\"description\":\"Keep it simple.\",\"imageUrl\":[\"/catalogue/images/classic.jpg\",\"/catalogue/images/classic2.jpg\"],\"price\":12,\"count\":127,\"tag\":[\"brown\",\"green\"]}\n"
+    },
+    "carts-items": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012/30018",
+        "capture_name": "carts_items",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8"
+      },
+      "body": "[{\"id\":\"6a7c6c288719df0001093730\",\"itemId\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"quantity\":2,\"unitPrice\":12.0}]"
+    },
+    "carts-created": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "carts_post",
+        "captured_at": "2026-08-12"
+      },
+      "status": 201,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8"
+      },
+      "body": "{\"id\":\"6a7c6c288719df0001093730\",\"itemId\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"quantity\":2,\"unitPrice\":12.0}"
+    },
+    "carts-deleted": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "cart_delete",
+        "captured_at": "2026-08-12"
+      },
+      "status": 202,
+      "headers": {},
+      "body": ""
+    },
+    "orders-created": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "orders_post",
+        "captured_at": "2026-08-12"
+      },
+      "status": 201,
+      "headers": {},
+      "body": "{\"id\":\"6a7c6c28683fbb0001d0a204\",\"customerId\":\"57a98d98e4b00679b4a830b2\",\"customer\":{\"id\":null,\"firstName\":\"User\",\"lastName\":\"Name\",\"username\":\"user\",\"addresses\":[],\"cards\":[]},\"address\":{\"id\":null,\"number\":\"246\",\"street\":\"Whitelees Road\",\"city\":\"Glasgow\",\"postcode\":\"G67 3DL\",\"country\":\"United Kingdom\"},\"card\":{\"id\":null,\"longNum\":\"5544154011345918\",\"expires\":\"08/19\",\"ccv\":\"958\"},\"items\":[{\"id\":\"6a7c6c288719df0001093730\",\"itemId\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"quantity\":1,\"unitPrice\":12}],\"shipment\":{\"id\":\"21dd6f03-d5cb-4dba-8e28-daa14d3e418a\",\"name\":\"57a98d98e4b00679b4a830b2\"},\"date\":\"2026-08-12T12:50:48.200+0000\",\"total\":16.99}"
+    },
+    "orders-list": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "front-end NodePort 30011",
+        "capture_name": "orders_get",
+        "captured_at": "2026-08-12"
+      },
+      "status": 201,
+      "headers": {},
+      "body": "[{\"customerId\":\"57a98d98e4b00679b4a830b2\",\"customer\":{\"firstName\":\"User\",\"lastName\":\"Name\",\"username\":\"user\",\"addresses\":[],\"cards\":[]},\"address\":{\"number\":\"246\",\"street\":\"Whitelees Road\",\"city\":\"Glasgow\",\"postcode\":\"G67 3DL\",\"country\":\"United Kingdom\"},\"card\":{\"longNum\":\"5544154011345918\",\"expires\":\"08/19\",\"ccv\":\"958\"},\"items\":[{\"itemId\":\"zzz4f044-b040-410d-8ead-4de0446aec7e\",\"quantity\":1,\"unitPrice\":12}],\"shipment\":{\"name\":\"57a98d98e4b00679b4a830b2\"},\"date\":\"2026-08-12T12:50:48.200+0000\",\"total\":16.99,\"_links\":{\"self\":{\"href\":\"http://orders/orders/6a7c6c28683fbb0001d0a204\"},\"order\":{\"href\":\"http://orders/orders/6a7c6c28683fbb0001d0a204\"}}}]"
+    },
+    "payment-authorised": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "payment_auth",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8"
+      },
+      "body": "{\"authorised\":true,\"message\":\"Payment authorised\"}\n"
+    },
+    "shipping-created": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "shipping_post",
+        "captured_at": "2026-08-12"
+      },
+      "status": 201,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8"
+      },
+      "body": "{\"id\":\"918b76a1-1b68-479c-8dc8-9b65c50a425c\",\"name\":\"57a98d98e4b00679b4a830b2\"}"
+    },
+    "queue-master-health": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "queue_master_health",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json;charset=UTF-8"
+      },
+      "body": "{\"health\":[{\"service\":\"queue-master\",\"status\":\"OK\",\"date\":\"2026-08-12T12:58:11.143Z\"},{\"service\":\"queue-master-rabbitmq\",\"status\":\"OK\",\"date\":\"2026-08-12T12:58:11.143Z\"}]}"
+    },
+    "user-login": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "user_login",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/hal+json"
+      },
+      "body": "{\"user\":{\"firstName\":\"User\",\"lastName\":\"Name\",\"username\":\"user\",\"id\":\"57a98d98e4b00679b4a830b2\",\"_links\":{\"addresses\":{\"href\":\"http://user/customers/57a98d98e4b00679b4a830b2/addresses\"},\"cards\":{\"href\":\"http://user/customers/57a98d98e4b00679b4a830b2/cards\"},\"customer\":{\"href\":\"http://user/customers/57a98d98e4b00679b4a830b2\"},\"self\":{\"href\":\"http://user/customers/57a98d98e4b00679b4a830b2\"}}}}\n"
+    },
+    "user-customer": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "user_customer",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/hal+json"
+      },
+      "body": "{\"firstName\":\"User\",\"lastName\":\"Name\",\"username\":\"user\",\"id\":\"57a98d98e4b00679b4a830b2\",\"_links\":{\"addresses\":{\"href\":\"http://user/customers/57a98d98e4b00679b4a830b2/addresses\"},\"cards\":{\"href\":\"http://user/customers/57a98d98e4b00679b4a830b2/cards\"},\"customer\":{\"href\":\"http://user/customers/57a98d98e4b00679b4a830b2\"},\"self\":{\"href\":\"http://user/customers/57a98d98e4b00679b4a830b2\"}}}\n"
+    },
+    "user-addresses": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "user_addresses",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/hal+json"
+      },
+      "body": "{\"_embedded\":{\"address\":[{\"street\":\"Whitelees Road\",\"number\":\"246\",\"country\":\"United Kingdom\",\"city\":\"Glasgow\",\"postcode\":\"G67 3DL\",\"id\":\"57a98d98e4b00679b4a830b0\",\"_links\":{\"address\":{\"href\":\"http://user/addresses/57a98d98e4b00679b4a830b0\"},\"self\":{\"href\":\"http://user/addresses/57a98d98e4b00679b4a830b0\"}}}]}}\n"
+    },
+    "user-cards": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012-30018",
+        "capture_name": "user_cards",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/hal+json"
+      },
+      "body": "{\"_embedded\":{\"card\":[{\"longNum\":\"5544154011345918\",\"expires\":\"08/19\",\"ccv\":\"958\",\"id\":\"57a98d98e4b00679b4a830b1\",\"_links\":{\"card\":{\"href\":\"http://user/cards/57a98d98e4b00679b4a830b1\"},\"self\":{\"href\":\"http://user/cards/57a98d98e4b00679b4a830b1\"}}}]}}\n"
+    },
+    "user-address": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012/30018",
+        "capture_name": "user_address",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/hal+json"
+      },
+      "body": "{\"street\":\"Whitelees Road\",\"number\":\"246\",\"country\":\"United Kingdom\",\"city\":\"Glasgow\",\"postcode\":\"G67 3DL\",\"id\":\"57a98d98e4b00679b4a830b0\",\"_links\":{\"address\":{\"href\":\"http://user/addresses/57a98d98e4b00679b4a830b0\"},\"self\":{\"href\":\"http://user/addresses/57a98d98e4b00679b4a830b0\"}}}\n"
+    },
+    "user-card": {
+      "source": {
+        "mode": "Direct",
+        "namespace": "sock-shop-direct",
+        "host": "ubuntu-local",
+        "boundary": "application NodePorts 30012/30018",
+        "capture_name": "user_card",
+        "captured_at": "2026-08-12"
+      },
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/hal+json"
+      },
+      "body": "{\"longNum\":\"5544154011345918\",\"expires\":\"08/19\",\"ccv\":\"958\",\"id\":\"57a98d98e4b00679b4a830b1\",\"_links\":{\"card\":{\"href\":\"http://user/cards/57a98d98e4b00679b4a830b1\"},\"self\":{\"href\":\"http://user/cards/57a98d98e4b00679b4a830b1\"}}}\n"
+    }
+  },
+  "latency_calibration": {
+    "mode": "Direct",
+    "namespace": "sock-shop-direct",
+    "host": "ubuntu-local",
+    "boundary": "NodePort persistent HTTP from the HybriSim Windows host",
+    "started_at": "2026-08-21T22:35:57+08:00",
+    "completed_at": "2026-08-21T22:36:13+08:00",
+    "warmup_requests_per_operation": 10,
+    "measured_requests_per_operation": 300,
+    "trim_fraction_each_side": 0.05,
+    "empirical_sample_count": 100,
+    "raw_measurements": "latency_measurements.json",
+    "operation_profiles": "operation_profiles.json",
+    "human_summary": "delay_calibration.csv"
+  }
+}
